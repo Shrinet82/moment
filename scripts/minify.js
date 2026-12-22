@@ -22,7 +22,7 @@ Object.keys(files).forEach(function (target) {
             mangle: true,
             output: {
                 ascii_only: true,
-                comments: /^!|@preserve|@license|@cc_on/i,
+                comments: /(?:^!|@preserve|@license|@cc_on)/i,
             },
             sourceMap: {
                 filename: path.basename(target),
