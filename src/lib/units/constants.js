@@ -1,4 +1,4 @@
-export var YEAR = 0,
+export const YEAR = 0,
     MONTH = 1,
     DATE = 2,
     HOUR = 3,
