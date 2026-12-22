@@ -40,7 +40,7 @@ if (!withLocales.moment || !withLocales.moment.locales().includes('fr')) {
     throw new Error('Minified all-locales bundle failed');
 }
 
-const localeMetadata = /^\s*\/\/! locale :/gm;
+const localeMetadata = /^[^\S\r\n\u2028\u2029]*\/\/! locale :/gm;
 const momentMetadata = fs
     .readFileSync(path.join(packageDir, 'src/moment.js'), 'utf8')
     .split('\n\n')[0];
