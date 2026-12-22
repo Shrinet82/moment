@@ -51,7 +51,7 @@ function makeAs(alias) {
     };
 }
 
-var asMilliseconds = makeAs('ms'),
+const asMilliseconds = makeAs('ms'),
     asSeconds = makeAs('s'),
     asMinutes = makeAs('m'),
     asHours = makeAs('h'),
