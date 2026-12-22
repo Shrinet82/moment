@@ -1,6 +1,6 @@
 import { Moment } from './constructor';
 
-var proto = Moment.prototype;
+const proto = Moment.prototype;
 
 import { add, subtract } from './add-subtract';
 import { calendar } from './calendar';
