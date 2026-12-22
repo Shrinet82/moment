@@ -1,8 +1,6 @@
-var some;
-if (Array.prototype.some) {
-    some = Array.prototype.some;
-} else {
-    some = function (fun) {
+const some =
+    Array.prototype.some ||
+    function (fun) {
         var t = Object(this),
             len = t.length >>> 0,
             i;
@@ -15,6 +13,5 @@ if (Array.prototype.some) {
 
         return false;
     };
-}
 
 export { some as default };
