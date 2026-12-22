@@ -1,6 +1,6 @@
 import { formattingTokens } from '../format/format';
 
-export var defaultLongDateFormat = {
+export const defaultLongDateFormat = {
     LTS: 'h:mm:ss A',
     LT: 'h:mm A',
     L: 'MM/DD/YYYY',
