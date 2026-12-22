@@ -32,4 +32,4 @@ addParseToken('Do', function (input, array) {
 
 // MOMENTS
 
-export var getSetDayOfMonth = makeGetSet('Date', true);
+export const getSetDayOfMonth = makeGetSet('Date', true);
