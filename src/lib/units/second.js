@@ -21,4 +21,4 @@ addParseToken(['s', 'ss'], SECOND);
 
 // MOMENTS
 
-export var getSetSecond = makeGetSet('Seconds', false);
+export const getSetSecond = makeGetSet('Seconds', false);
