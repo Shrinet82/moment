@@ -12,7 +12,7 @@ function makeGetter(name) {
     };
 }
 
-var milliseconds = makeGetter('milliseconds'),
+const milliseconds = makeGetter('milliseconds'),
     seconds = makeGetter('seconds'),
     minutes = makeGetter('minutes'),
     hours = makeGetter('hours'),
