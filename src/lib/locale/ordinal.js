@@ -1,4 +1,4 @@
-var defaultOrdinal = '%d',
+const defaultOrdinal = '%d',
     defaultDayOfMonthOrdinalParse = /\d{1,2}/;
 
 export { defaultOrdinal, defaultDayOfMonthOrdinalParse };
