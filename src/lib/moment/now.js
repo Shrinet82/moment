@@ -1,3 +1,3 @@
-export var now = function () {
+export const now = function () {
     return Date.now ? Date.now() : +new Date();
 };
