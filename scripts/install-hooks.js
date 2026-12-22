@@ -17,7 +17,7 @@ fs.mkdirSync(hooksPath, { recursive: true });
     const destination = path.join(hooksPath, hook);
 
     fs.copyFileSync(path.join(root, '.githooks', hook), destination);
-    fs.chmodSync(destination, 0o755);
+    fs.chmodSync(destination, 0o700);
 });
 
 childProcess.execFileSync(
