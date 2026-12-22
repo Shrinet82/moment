@@ -1,4 +1,4 @@
-export var defaultCalendar = {
+export const defaultCalendar = {
     sameDay: '[Today at] LT',
     nextDay: '[Tomorrow at] LT',
     nextWeek: 'dddd [at] LT',
