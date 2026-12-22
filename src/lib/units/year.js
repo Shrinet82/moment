@@ -68,7 +68,7 @@ hooks.parseTwoDigitYear = function (input) {
 
 // MOMENTS
 
-export var getSetYear = makeGetSet('FullYear', true);
+export const getSetYear = makeGetSet('FullYear', true);
 
 export function getIsLeapYear() {
     return isLeapYear(this.year());
