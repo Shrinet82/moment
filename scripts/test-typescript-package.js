@@ -9,6 +9,19 @@ if (!fs.existsSync(path.join(packageDir, 'package.json'))) {
     throw new Error('Package not found: ' + packageDir);
 }
 
+const canonicalPackageDir = fs.realpathSync(packageDir);
+const relativePackageDir = path.relative(
+    fs.realpathSync(process.cwd()),
+    canonicalPackageDir
+);
+if (
+    relativePackageDir === '..' ||
+    relativePackageDir.startsWith('..' + path.sep) ||
+    path.isAbsolute(relativePackageDir)
+) {
+    throw new Error('Package directory must be within the working directory');
+}
+
 fs.rmSync(fixtureDir, { recursive: true, force: true });
 for (const project of ['legacy', 'modern']) {
     fs.cpSync(
@@ -39,7 +52,11 @@ function rewriteImports(directory) {
 
 rewriteImports(fixtureDir);
 fs.mkdirSync(path.join(fixtureDir, 'node_modules'), { recursive: true });
-fs.symlinkSync(packageDir, path.join(fixtureDir, 'node_modules/moment'), 'dir');
+fs.symlinkSync(
+    canonicalPackageDir,
+    path.join(fixtureDir, 'node_modules/moment'),
+    'dir'
+);
 
 const tests = [
     ['1.8', 'node_modules/typescript1/lib/tsc.js', ['--project', 'legacy']],
