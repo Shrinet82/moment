@@ -57,5 +57,5 @@ export function addSubtract(mom, duration, isAdding, updateOffset) {
     }
 }
 
-export var add = createAdder(1, 'add'),
+export const add = createAdder(1, 'add'),
     subtract = createAdder(-1, 'subtract');
