@@ -20,7 +20,7 @@ import {
 // meridiem
 import { defaultLocaleMeridiemParse } from '../units/hour';
 
-export var baseConfig = {
+export const baseConfig = {
     calendar: defaultCalendar,
     longDateFormat: defaultLongDateFormat,
     invalidDate: defaultInvalidDate,
