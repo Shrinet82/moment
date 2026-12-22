@@ -48,7 +48,7 @@ addRegexToken('S', match1to3, match1);
 addRegexToken('SS', match1to3, match2);
 addRegexToken('SSS', match1to3, match3);
 
-var token, getSetMillisecond;
+var token;
 for (token = 'SSSS'; token.length <= 9; token += 'S') {
     addRegexToken(token, matchUnsigned);
 }
@@ -61,6 +61,6 @@ for (token = 'S'; token.length <= 9; token += 'S') {
     addParseToken(token, parseMs);
 }
 
-getSetMillisecond = makeGetSet('Milliseconds', false);
+const getSetMillisecond = makeGetSet('Milliseconds', false);
 
 export { getSetMillisecond };
