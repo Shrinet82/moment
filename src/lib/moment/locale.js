@@ -18,7 +18,7 @@ export function locale(key) {
     }
 }
 
-export var lang = deprecate(
+export const lang = deprecate(
     'moment().lang() is deprecated. Instead, use moment().localeData() to get the language configuration. Use moment().locale() to change languages.',
     function (key) {
         if (key === undefined) {
