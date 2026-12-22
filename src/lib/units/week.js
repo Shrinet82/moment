@@ -36,7 +36,7 @@ export function localeWeek(mom) {
     return weekOfYear(mom, this._week.dow, this._week.doy).week;
 }
 
-export var defaultLocaleWeek = {
+export const defaultLocaleWeek = {
     dow: 0, // Sunday is the first day of the week.
     doy: 6, // The week that contains Jan 6th is the first week of the year.
 };
