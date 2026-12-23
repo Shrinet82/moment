@@ -27,9 +27,9 @@ function offset(token, separator) {
         }
         return (
             sign +
-            zeroFill(~~(offset / 60), 2) +
+            zeroFill(Math.trunc(offset / 60), 2) +
             separator +
-            zeroFill(~~offset % 60, 2)
+            zeroFill(Math.trunc(offset) % 60, 2)
         );
     });
 }
