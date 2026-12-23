@@ -47,9 +47,7 @@ export function toISOString() {
     months %= 12;
 
     // inspired by https://github.com/dordille/moment-isoduration/blob/master/moment.isoduration.js
-    s = seconds
-        ? seconds.toFixed(3).replace(/0+$/, '').replace(/\.$/, '')
-        : '';
+    s = seconds ? seconds.toFixed(3).replace(/0+$/, '').replace(/\.$/, '') : '';
 
     totalSign = total < 0 ? '-' : '';
     ymSign = sign(this._months) !== sign(total) ? '-' : '';
