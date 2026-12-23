@@ -15,11 +15,11 @@ import toInt from '../utils/to-int';
 // FORMATTING
 
 addFormatToken('S', 0, 0, function () {
-    return ~~(this.millisecond() / 100);
+    return Math.trunc(this.millisecond() / 100);
 });
 
 addFormatToken(0, ['SS', 2], 0, function () {
-    return ~~(this.millisecond() / 10);
+    return Math.trunc(this.millisecond() / 10);
 });
 
 addFormatToken(0, ['SSS', 3], 0, 'millisecond');
