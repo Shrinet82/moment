@@ -154,7 +154,7 @@ function preprocessRFC2822(s) {
         .replace(/\([^()]*\)|[\n\t]/g, ' ')
         .replace(/(\s\s+)/g, ' ')
         .replace(/^\s\s*/, '')
-        .replace(/\s\s*$/, '');
+        .replace(/\s+$/, '');
 }
 
 function checkWeekday(weekdayStr, parsedInput, config) {
